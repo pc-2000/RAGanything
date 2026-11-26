@@ -90,7 +90,7 @@ This repository is based on upstream [HKUDS/RAG-Anything](https://github.com/HKU
 
 ### Reproducible benchmarks
 
-- **ViDoSeek 15-PDF diagnostic subset**: fixed 15 PDFs / 270 pages / 67 questions; paired comparison of `vector_only` (local BGE-M3) vs `graph_mix` (LightRAG mix); frozen configs, page-level Recall/MRR, cost ledger, cache vs real latency separation, and hash guards against older experiment artifacts. Entry: `scripts/run_vidoseek15.py`. Docs: [docs/vidoseek15.md](docs/vidoseek15.md).
+- **ViDoSeek 150-PDF diagnostic subset**: fixed 150 PDFs / 2721 pages / 607 questions; paired comparison of `vector_only` (local BGE-M3) vs `graph_mix` (LightRAG mix); frozen configs, page-level Recall/MRR, cost ledger, cache vs real latency separation, and hash guards against older experiment artifacts. Entry: `scripts/run_vidoseek15.py`. Docs: [docs/vidoseek15.md](docs/vidoseek15.md).
 - **Earlier benchmark9 / benchmark24 pipelines**: ingest verification, train/dev-style splits, multi-arm comparison (vector / mix / rerank), resumable runs, and result verification. Docs: [docs/benchmark9.md](docs/benchmark9.md), [docs/benchmark24.md](docs/benchmark24.md).
 
 ### Structure-aware chunking and evidence-page audit
