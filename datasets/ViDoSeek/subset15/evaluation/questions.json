@@ -1,0 +1,875 @@
+{
+  "examples": [
+    {
+      "uid": "00635dc8c9b99e2c839ade4ee486b54a1bf70a67_1",
+      "query": "Which etiology is identified as causing the highest number of liver transplantation cases in 2020 according to the Stanford MEDICINE Liver Transplantation for Alcohol-Associated Liver Disease report?",
+      "reference_answer": "Alcohol",
+      "meta_info": {
+        "file_name": "00635dc8c9b99e2c839ade4ee486b54a1bf70a67.pdf",
+        "reference_page": [
+          3
+        ],
+        "source_type": "chart",
+        "query_type": "multi_hop"
+      }
+    },
+    {
+      "uid": "05431d0c73a506ba1e04ca357b7d8bdbf6efa7f5_2",
+      "query": "In the section Financial Overview of the Healthcare Trust Inc. First Quarter 2017 Investor Presentation, what is the value of Total Assets?",
+      "reference_answer": "$2,240,811",
+      "meta_info": {
+        "file_name": "05431d0c73a506ba1e04ca357b7d8bdbf6efa7f5.pdf",
+        "reference_page": [
+          6
+        ],
+        "source_type": "table",
+        "query_type": "multi_hop"
+      }
+    },
+    {
+      "uid": "05431d0c73a506ba1e04ca357b7d8bdbf6efa7f5_4",
+      "query": "According to the Healthcare Landscape in the AR Global HTI Healthcare Trust Inc. presentation, what type of care has the highest Service Intensity (Acuity)?",
+      "reference_answer": "Acute Care",
+      "meta_info": {
+        "file_name": "05431d0c73a506ba1e04ca357b7d8bdbf6efa7f5.pdf",
+        "reference_page": [
+          11
+        ],
+        "source_type": "chart",
+        "query_type": "multi_hop"
+      }
+    },
+    {
+      "uid": "05431d0c73a506ba1e04ca357b7d8bdbf6efa7f5_1",
+      "query": "What is the Percentage Leased of Hospitals according to the Portfolio Snapshot – 3/31/2017?",
+      "reference_answer": "77.6%",
+      "meta_info": {
+        "file_name": "05431d0c73a506ba1e04ca357b7d8bdbf6efa7f5.pdf",
+        "reference_page": [
+          5
+        ],
+        "source_type": "table",
+        "query_type": "multi_hop"
+      }
+    },
+    {
+      "uid": "05431d0c73a506ba1e04ca357b7d8bdbf6efa7f5_0",
+      "query": "How much was invested on 3/31/2017 according to the Healthcare Trust Inc. First Quarter 2017 Investor Presentation?",
+      "reference_answer": "$2.35 Billion",
+      "meta_info": {
+        "file_name": "05431d0c73a506ba1e04ca357b7d8bdbf6efa7f5.pdf",
+        "reference_page": [
+          5
+        ],
+        "source_type": "2d_layout",
+        "query_type": "single_hop"
+      }
+    },
+    {
+      "uid": "00635dc8c9b99e2c839ade4ee486b54a1bf70a67_2",
+      "query": "What is the survival rate at 1 year for patients who undergo early liver transplantation according to the American Consortium of Early Liver Transplantation for Alcoholic Hepatitis (ACCELERATE-AH)?",
+      "reference_answer": "94%.",
+      "meta_info": {
+        "file_name": "00635dc8c9b99e2c839ade4ee486b54a1bf70a67.pdf",
+        "reference_page": [
+          9
+        ],
+        "source_type": "2d_layout",
+        "query_type": "multi_hop"
+      }
+    },
+    {
+      "uid": "00635dc8c9b99e2c839ade4ee486b54a1bf70a67_0",
+      "query": "According to the Spectrum of ALD from Stanford Medicine, what percentage of people may develop Fibrosis on top of Steatosis?",
+      "reference_answer": "10-20%",
+      "meta_info": {
+        "file_name": "00635dc8c9b99e2c839ade4ee486b54a1bf70a67.pdf",
+        "reference_page": [
+          2
+        ],
+        "source_type": "2d_layout",
+        "query_type": "multi_hop"
+      }
+    },
+    {
+      "uid": "05431d0c73a506ba1e04ca357b7d8bdbf6efa7f5_3",
+      "query": "How many dollars does Healthcare expect to grow to by 2025 according to the AR Global HTI presentation on investing in healthcare?",
+      "reference_answer": "$5.5 trillion",
+      "meta_info": {
+        "file_name": "05431d0c73a506ba1e04ca357b7d8bdbf6efa7f5.pdf",
+        "reference_page": [
+          9
+        ],
+        "source_type": "text",
+        "query_type": "multi_hop"
+      }
+    },
+    {
+      "uid": "00635dc8c9b99e2c839ade4ee486b54a1bf70a67_5",
+      "query": "According to table 6 of Predicting alcohol relapse in the Stanford MEDICINE document, what is the hazard ratio associated with stopping drinking when diagnosed with liver disease?",
+      "reference_answer": "0.43",
+      "meta_info": {
+        "file_name": "00635dc8c9b99e2c839ade4ee486b54a1bf70a67.pdf",
+        "reference_page": [
+          14
+        ],
+        "source_type": "table",
+        "query_type": "multi_hop"
+      }
+    },
+    {
+      "uid": "00635dc8c9b99e2c839ade4ee486b54a1bf70a67_3",
+      "query": "According to the Treatment algorithm for AH process in the Stanford MEDICINE document, how is moderate alcoholic hepatitis distinguished from severe alcoholic hepatitis using clinical scores from modified discriminant function (mDF) or Model for End-stage Liver Disease (MELD) score?",
+      "reference_answer": "If mDF ≤32 or MELD ≤20:moderate alcoholic hepatitis;If mDF >32 or MELD >20:severe alcoholic hepatitis.",
+      "meta_info": {
+        "file_name": "00635dc8c9b99e2c839ade4ee486b54a1bf70a67.pdf",
+        "reference_page": [
+          11
+        ],
+        "source_type": "2d_layout",
+        "query_type": "single_hop"
+      }
+    },
+    {
+      "uid": "00635dc8c9b99e2c839ade4ee486b54a1bf70a67_4",
+      "query": "Using the SALT score to predict sustained alcohol use post-liver transplant, how does a person's score change if they consume more than 10 drinks a day according to the SALT Score table?",
+      "reference_answer": "+4 .",
+      "meta_info": {
+        "file_name": "00635dc8c9b99e2c839ade4ee486b54a1bf70a67.pdf",
+        "reference_page": [
+          13
+        ],
+        "source_type": "table",
+        "query_type": "multi_hop"
+      }
+    },
+    {
+      "uid": "035f7ae44821cbb6191454cffc3a81cbc5cfc9d5_3",
+      "query": "What does the \"T\" in the VLRT framework stand for in the context of quant Mutual Fund's investment strategy?",
+      "reference_answer": "TIME",
+      "meta_info": {
+        "file_name": "035f7ae44821cbb6191454cffc3a81cbc5cfc9d5.pdf",
+        "reference_page": [
+          10
+        ],
+        "source_type": "2d_layout",
+        "query_type": "single_hop"
+      }
+    },
+    {
+      "uid": "03a13137407ae65720369c919743d742ea048c00_1",
+      "query": "What are the dependencies of parts of digital engineering as outlined in the Systems Engineering Research Center's presentation on Digital Thread Enabled Acquisition?",
+      "reference_answer": "Model Repositories",
+      "meta_info": {
+        "file_name": "03a13137407ae65720369c919743d742ea048c00.pdf",
+        "reference_page": [
+          6
+        ],
+        "source_type": "2d_layout",
+        "query_type": "single_hop"
+      }
+    },
+    {
+      "uid": "035f7ae44821cbb6191454cffc3a81cbc5cfc9d5_4",
+      "query": "What are the components of Dynamic Money Management as outlined in the quant Mutual Fund's VLRT Framework?",
+      "reference_answer": "Growth Investing,Value Investing,Carry Investing,Active Investing,Passive Investing\n",
+      "meta_info": {
+        "file_name": "035f7ae44821cbb6191454cffc3a81cbc5cfc9d5.pdf",
+        "reference_page": [
+          11
+        ],
+        "source_type": "2d_layout",
+        "query_type": "single_hop"
+      }
+    },
+    {
+      "uid": "03a13137407ae65720369c919743d742ea048c00_0",
+      "query": "What are the dependencies of parts of traditional engineering as outlined in the Systems Engineering Research Center document?",
+      "reference_answer": "Implicit Dependencies between Document",
+      "meta_info": {
+        "file_name": "03a13137407ae65720369c919743d742ea048c00.pdf",
+        "reference_page": [
+          5
+        ],
+        "source_type": "2d_layout",
+        "query_type": "single_hop"
+      }
+    },
+    {
+      "uid": "035f7ae44821cbb6191454cffc3a81cbc5cfc9d5_2",
+      "query": "What is absolute in investment philosophy according to quant Mutual Fund's approach?",
+      "reference_answer": "We believe consistent outperformance requires complete freedom from looking at the world relatively. It is why we design investment strategies with an absolute objective irrespective of market conditions. With this absolute objective, comes clarity of thought. Being relevant requires an absolute focus on returns.",
+      "meta_info": {
+        "file_name": "035f7ae44821cbb6191454cffc3a81cbc5cfc9d5.pdf",
+        "reference_page": [
+          7
+        ],
+        "source_type": "table",
+        "query_type": "single_hop"
+      }
+    },
+    {
+      "uid": "035f7ae44821cbb6191454cffc3a81cbc5cfc9d5_1",
+      "query": "What are quant's product offerings in the multi asset, multi manager segment?",
+      "reference_answer": "EquitySchemes,HybridSchemes,DebtScheme.",
+      "meta_info": {
+        "file_name": "035f7ae44821cbb6191454cffc3a81cbc5cfc9d5.pdf",
+        "reference_page": [
+          3
+        ],
+        "source_type": "2d_layout",
+        "query_type": "single_hop"
+      }
+    },
+    {
+      "uid": "04787b8b2a5d62fdd928d716356ca6c3e7554251_0",
+      "query": "What are the three components of the transitioning HPC I/O Storage Stack mentioned in the Seagate presentation on Accelerating Spectrum Scale with an Intelligent IO Manager?",
+      "reference_answer": "Memory,Parallel File System,Tape Archive",
+      "meta_info": {
+        "file_name": "04787b8b2a5d62fdd928d716356ca6c3e7554251.pdf",
+        "reference_page": [
+          3
+        ],
+        "source_type": "2d_layout",
+        "query_type": "single_hop"
+      }
+    },
+    {
+      "uid": "04787b8b2a5d62fdd928d716356ca6c3e7554251_1",
+      "query": "How long is the residence time for Cloud Archive storage in the HPC I/O Storage Stack as depicted in the Seagate presentation?",
+      "reference_answer": "The residence time for Cloud Archive storage is forever.",
+      "meta_info": {
+        "file_name": "04787b8b2a5d62fdd928d716356ca6c3e7554251.pdf",
+        "reference_page": [
+          4
+        ],
+        "source_type": "2d_layout",
+        "query_type": "single_hop"
+      }
+    },
+    {
+      "uid": "00362e0c00ff5aaff038a11f970f2c0c35addd1e_2",
+      "query": "What is the largest percentage of RIPE 73 attendee types according to the Closing Plenary by Hans Petter Holen?",
+      "reference_answer": "Commercial",
+      "meta_info": {
+        "file_name": "00362e0c00ff5aaff038a11f970f2c0c35addd1e.pdf",
+        "reference_page": [
+          7
+        ],
+        "source_type": "chart",
+        "query_type": "multi_hop"
+      }
+    },
+    {
+      "uid": "046ab04bd04d4671ad4a37f44281444f3882b714_2",
+      "query": "What is the number of departure and arrival flights for the busiest state on 14 April 2021 according to the EUROCONTROL COVID-19 Impact Assessment?",
+      "reference_answer": "1,934",
+      "meta_info": {
+        "file_name": "046ab04bd04d4671ad4a37f44281444f3882b714.pdf",
+        "reference_page": [
+          2
+        ],
+        "source_type": "chart",
+        "query_type": "multi_hop"
+      }
+    },
+    {
+      "uid": "046ab04bd04d4671ad4a37f44281444f3882b714_1",
+      "query": "What was the percentage decrease in domestic traffic in Europe compared to 2019 according to the EUROCONTROL COVID-19 Impact Assessment?",
+      "reference_answer": "67%",
+      "meta_info": {
+        "file_name": "046ab04bd04d4671ad4a37f44281444f3882b714.pdf",
+        "reference_page": [
+          2
+        ],
+        "source_type": "text",
+        "query_type": "multi_hop"
+      }
+    },
+    {
+      "uid": "020bcb3e110f77717003542c1d705ccb7f551ea0_5",
+      "query": "Since when has GLONASS been included in the observations according to the IAG Scientific Assembly 2013 presentation by Fritsche et al.?",
+      "reference_answer": "GLONASS included since 01. January 2002",
+      "meta_info": {
+        "file_name": "020bcb3e110f77717003542c1d705ccb7f551ea0.pdf",
+        "reference_page": [
+          3
+        ],
+        "source_type": "text",
+        "query_type": "single_hop"
+      }
+    },
+    {
+      "uid": "04787b8b2a5d62fdd928d716356ca6c3e7554251_3",
+      "query": "How many 7200RPM HDDs are used in the test shown in the Seagate pre-alpha results for \"Invisible\" Flash?",
+      "reference_answer": "80",
+      "meta_info": {
+        "file_name": "04787b8b2a5d62fdd928d716356ca6c3e7554251.pdf",
+        "reference_page": [
+          7
+        ],
+        "source_type": "chart",
+        "query_type": "multi_hop"
+      }
+    },
+    {
+      "uid": "046ab04bd04d4671ad4a37f44281444f3882b714_5",
+      "query": "What is the number of flights on Wednesday, April 14th, in the Overall traffic situation at network level according to the EUROCONTROL Comprehensive Assessment?",
+      "reference_answer": "10,945 flights",
+      "meta_info": {
+        "file_name": "046ab04bd04d4671ad4a37f44281444f3882b714.pdf",
+        "reference_page": [
+          4
+        ],
+        "source_type": "2d_layout",
+        "query_type": "multi_hop"
+      }
+    },
+    {
+      "uid": "020bcb3e110f77717003542c1d705ccb7f551ea0_4",
+      "query": "How many GNSS stations are included in total, and how many of those have GLONASS observations according to the IAG Scientific Assembly 2013 presentation by Fritsche et al.?",
+      "reference_answer": "There are 340 GNSS stations in total, with 140 having GLONASS observations.",
+      "meta_info": {
+        "file_name": "020bcb3e110f77717003542c1d705ccb7f551ea0.pdf",
+        "reference_page": [
+          3
+        ],
+        "source_type": "text",
+        "query_type": "multi_hop"
+      }
+    },
+    {
+      "uid": "046ab04bd04d4671ad4a37f44281444f3882b714_0",
+      "query": "What was the total number of flights on Wednesday, April 14, 2021, according to the EUROCONTROL COVID-19 Impact Assessment, and how does that compare to 2019 levels?",
+      "reference_answer": "There were 10,945 flights, which is 35% of the 2019 levels.",
+      "meta_info": {
+        "file_name": "046ab04bd04d4671ad4a37f44281444f3882b714.pdf",
+        "reference_page": [
+          2
+        ],
+        "source_type": "text",
+        "query_type": "multi_hop"
+      }
+    },
+    {
+      "uid": "00362e0c00ff5aaff038a11f970f2c0c35addd1e_1",
+      "query": "What percentage of RIPE 73 attendees are newcomers according to the Closing Plenary presentation by Hans Petter Holen on 28 October 2016?",
+      "reference_answer": "28%",
+      "meta_info": {
+        "file_name": "00362e0c00ff5aaff038a11f970f2c0c35addd1e.pdf",
+        "reference_page": [
+          4
+        ],
+        "source_type": "chart",
+        "query_type": "multi_hop"
+      }
+    },
+    {
+      "uid": "020bcb3e110f77717003542c1d705ccb7f551ea0_2",
+      "query": "What is the scale rate (ppb/y) for GPS+GLONASS in the Terrestrial Reference Frame (TRF) comparison presented by Fritsche et al. at the IAG Scientific Assembly 2013?",
+      "reference_answer": "-0.02",
+      "meta_info": {
+        "file_name": "020bcb3e110f77717003542c1d705ccb7f551ea0.pdf",
+        "reference_page": [
+          7
+        ],
+        "source_type": "table",
+        "query_type": "multi_hop"
+      }
+    },
+    {
+      "uid": "00362e0c00ff5aaff038a11f970f2c0c35addd1e_3",
+      "query": "What percentage of participants are Government according to the Attendees - Type of Organisation chart from the RIPE 73 Closing Plenary by Hans Petter Holen?",
+      "reference_answer": "4%",
+      "meta_info": {
+        "file_name": "00362e0c00ff5aaff038a11f970f2c0c35addd1e.pdf",
+        "reference_page": [
+          7
+        ],
+        "source_type": "chart",
+        "query_type": "multi_hop"
+      }
+    },
+    {
+      "uid": "020bcb3e110f77717003542c1d705ccb7f551ea0_3",
+      "query": "What time period does the reprocessing of observation data cover in the IAG Scientific Assembly 2013 presentation by Fritsche et al.?",
+      "reference_answer": "1994 to 2011.",
+      "meta_info": {
+        "file_name": "020bcb3e110f77717003542c1d705ccb7f551ea0.pdf",
+        "reference_page": [
+          3
+        ],
+        "source_type": "text",
+        "query_type": "single_hop"
+      }
+    },
+    {
+      "uid": "04787b8b2a5d62fdd928d716356ca6c3e7554251_2",
+      "query": "What are the three types of Flash Acceleration mentioned in the Seagate presentation on \"Flash Tiers come in many shapes...\"?",
+      "reference_answer": "Server side,Network attached,Enhanced Storage.",
+      "meta_info": {
+        "file_name": "04787b8b2a5d62fdd928d716356ca6c3e7554251.pdf",
+        "reference_page": [
+          5
+        ],
+        "source_type": "table",
+        "query_type": "single_hop"
+      }
+    },
+    {
+      "uid": "020bcb3e110f77717003542c1d705ccb7f551ea0_0",
+      "query": "What are the two types of Terrestrial Reference Frames (TRF) compared in the table from the IAG Scientific Assembly 2013 presentation by Fritsche et al.?",
+      "reference_answer": "GPS-only,GPS+GLONASS.",
+      "meta_info": {
+        "file_name": "020bcb3e110f77717003542c1d705ccb7f551ea0.pdf",
+        "reference_page": [
+          7
+        ],
+        "source_type": "table",
+        "query_type": "single_hop"
+      }
+    },
+    {
+      "uid": "020bcb3e110f77717003542c1d705ccb7f551ea0_1",
+      "query": "What is the translation in the X direction (mm) for GPS-only according to the Terrestrial Reference Frame (TRF) data from the IAG Scientific Assembly 2013 presentation by Fritsche et al.?",
+      "reference_answer": "-4.3",
+      "meta_info": {
+        "file_name": "020bcb3e110f77717003542c1d705ccb7f551ea0.pdf",
+        "reference_page": [
+          7
+        ],
+        "source_type": "table",
+        "query_type": "multi_hop"
+      }
+    },
+    {
+      "uid": "048ce9cbabf9b58c9764e8be143b7196b5478ac1_1",
+      "query": "What is the vision of Flossie's Bed & Breakfast as described in their promotional material?",
+      "reference_answer": "Flossie's Bed & Breakfast aim to share the warmth of African \"Ubuntu\". People from all walks of life meet & mingle under our roof, learning from each other. We aim to give our customers a foreign experience that feels like home away from hom.",
+      "meta_info": {
+        "file_name": "048ce9cbabf9b58c9764e8be143b7196b5478ac1.pdf",
+        "reference_page": [
+          3
+        ],
+        "source_type": "2d_layout",
+        "query_type": "single_hop"
+      }
+    },
+    {
+      "uid": "00362e0c00ff5aaff038a11f970f2c0c35addd1e_0",
+      "query": "Which RIPE meeting shown in the attendance graph for RIPE 69 to RIPE 73 has the least attendance?",
+      "reference_answer": "RIPE 71",
+      "meta_info": {
+        "file_name": "00362e0c00ff5aaff038a11f970f2c0c35addd1e.pdf",
+        "reference_page": [
+          3
+        ],
+        "source_type": "chart",
+        "query_type": "multi_hop"
+      }
+    },
+    {
+      "uid": "048ce9cbabf9b58c9764e8be143b7196b5478ac1_2",
+      "query": "What is the TEL of Flossie's Bed & Breakfast as provided in the contact details for 1161 Dube Street, Zone 1, Pimville, Soweto?",
+      "reference_answer": "011 933 2483",
+      "meta_info": {
+        "file_name": "048ce9cbabf9b58c9764e8be143b7196b5478ac1.pdf",
+        "reference_page": [
+          13
+        ],
+        "source_type": "text",
+        "query_type": "single_hop"
+      }
+    },
+    {
+      "uid": "046ab04bd04d4671ad4a37f44281444f3882b714_4",
+      "query": "What was the number of intra-European flights on 14 April according to the EUROCONTROL COVID-19 Impact Assessment?",
+      "reference_answer": "8,143",
+      "meta_info": {
+        "file_name": "046ab04bd04d4671ad4a37f44281444f3882b714.pdf",
+        "reference_page": [
+          3
+        ],
+        "source_type": "2d_layout",
+        "query_type": "multi_hop"
+      }
+    },
+    {
+      "uid": "00362e0c00ff5aaff038a11f970f2c0c35addd1e_4",
+      "query": "What is the number of participants at RIPE 69 according to the RIPE Meeting Attendance graph presented at the RIPE 73 Closing Plenary by Hans Petter Holen?",
+      "reference_answer": "609",
+      "meta_info": {
+        "file_name": "00362e0c00ff5aaff038a11f970f2c0c35addd1e.pdf",
+        "reference_page": [
+          3
+        ],
+        "source_type": "chart",
+        "query_type": "multi_hop"
+      }
+    },
+    {
+      "uid": "048ce9cbabf9b58c9764e8be143b7196b5478ac1_0",
+      "query": "What is the mission of Flossie's Bed & Breakfast as described in their promotional material?",
+      "reference_answer": "Flossie's Bed & Breakfast is an attractive establishment with modern architecture. Our staff pay attention to detail and ensure service. Guest can be assured of a stylish and refreshing overnight stay. Our Guided tours of Soweto will inform and entertain those with an interest in the township.",
+      "meta_info": {
+        "file_name": "048ce9cbabf9b58c9764e8be143b7196b5478ac1.pdf",
+        "reference_page": [
+          3
+        ],
+        "source_type": "2d_layout",
+        "query_type": "single_hop"
+      }
+    },
+    {
+      "uid": "029bee9c16e36444109f4e8e4eedf938e6b1c170_0",
+      "query": "What are the key features of EasyBuild as highlighted in the SC-Camp 2023 presentation by Xavier Besseron?",
+      "reference_answer": "1.Fully autonomous installation\n2.No admin privileges are required\n3.Highly configurable",
+      "meta_info": {
+        "file_name": "029bee9c16e36444109f4e8e4eedf938e6b1c170.pdf",
+        "reference_page": [
+          4
+        ],
+        "source_type": "2d_layout",
+        "query_type": "single_hop"
+      }
+    },
+    {
+      "uid": "029bee9c16e36444109f4e8e4eedf938e6b1c170_1",
+      "query": "What is the toolchain for OpenMPI 4.1.4 in the context of the EasyBuild installation process at SC-Camp 2023?",
+      "reference_answer": "gompi-2022b",
+      "meta_info": {
+        "file_name": "029bee9c16e36444109f4e8e4eedf938e6b1c170.pdf",
+        "reference_page": [
+          7
+        ],
+        "source_type": "2d_layout",
+        "query_type": "single_hop"
+      }
+    },
+    {
+      "uid": "029bee9c16e36444109f4e8e4eedf938e6b1c170_2",
+      "query": "What are common toolchains mentioned in the \"Installing Scientific Software on HPC with EasyBuild\" presentation at SC-Camp 2023?",
+      "reference_answer": "1.System toolchain: OS compilers and libraries, used to bootstrap other toolchains.\n1.FOSS toolchain consists of open source components,GCC, Open MPI, FlexiBLAS with OpenBLAS, ScaLAPACK, and FFTW.\n2,Intel toolchain based on Intel software,Intel C, C++ and Fortran compilers, Intel MPI, and Intel MKL librari.",
+      "meta_info": {
+        "file_name": "029bee9c16e36444109f4e8e4eedf938e6b1c170.pdf",
+        "reference_page": [
+          6
+        ],
+        "source_type": "text",
+        "query_type": "single_hop"
+      }
+    },
+    {
+      "uid": "0046a62271522f82bccb449a6da2a2c3b3438d6f_3",
+      "query": "If a child wants a biscuit, how many times does he need to read according to the reading guidelines?",
+      "reference_answer": "3 or more times.",
+      "meta_info": {
+        "file_name": "0046a62271522f82bccb449a6da2a2c3b3438d6f.pdf",
+        "reference_page": [
+          10
+        ],
+        "source_type": "text",
+        "query_type": "multi_hop"
+      }
+    },
+    {
+      "uid": "0046a62271522f82bccb449a6da2a2c3b3438d6f_2",
+      "query": "What do students need to prepare for gym class according to the Greenlands Community Primary School Year 4 timetable?",
+      "reference_answer": "they need the correct PE kit.",
+      "meta_info": {
+        "file_name": "0046a62271522f82bccb449a6da2a2c3b3438d6f.pdf",
+        "reference_page": [
+          7
+        ],
+        "source_type": "2d_layout",
+        "query_type": "single_hop"
+      }
+    },
+    {
+      "uid": "0046a62271522f82bccb449a6da2a2c3b3438d6f_1",
+      "query": "What test will be conducted on Friday according to the Greenlands Community Primary School Year 4 timetable?",
+      "reference_answer": "spelling test.",
+      "meta_info": {
+        "file_name": "0046a62271522f82bccb449a6da2a2c3b3438d6f.pdf",
+        "reference_page": [
+          5
+        ],
+        "source_type": "table",
+        "query_type": "single_hop"
+      }
+    },
+    {
+      "uid": "04b5c5ab0cf0130a8f8669a9de6eb1da2238e026_3",
+      "query": "How is Recall computed in the SnowPEx Validation concept?",
+      "reference_answer": "TP / (TP+FN)",
+      "meta_info": {
+        "file_name": "04b5c5ab0cf0130a8f8669a9de6eb1da2238e026.pdf",
+        "reference_page": [
+          5
+        ],
+        "source_type": "table",
+        "query_type": "single_hop"
+      }
+    },
+    {
+      "uid": "04b5c5ab0cf0130a8f8669a9de6eb1da2238e026_2",
+      "query": "What is the purpose of F-score in the context of the SnowPEx validation of Snow Cover extent products against Snow Depth in-situ observations?",
+      "reference_answer": "A metric accounting for both the Recall and False Alarm rate.",
+      "meta_info": {
+        "file_name": "04b5c5ab0cf0130a8f8669a9de6eb1da2238e026.pdf",
+        "reference_page": [
+          5
+        ],
+        "source_type": "table",
+        "query_type": "single_hop"
+      }
+    },
+    {
+      "uid": "04b5c5ab0cf0130a8f8669a9de6eb1da2238e026_0",
+      "query": "How is \"snow\" determined for snow products in the SnowPEx Validation concept?",
+      "reference_answer": "If SCF≥50% then ”snow” else ”no snow\".",
+      "meta_info": {
+        "file_name": "04b5c5ab0cf0130a8f8669a9de6eb1da2238e026.pdf",
+        "reference_page": [
+          4
+        ],
+        "source_type": "2d_layout",
+        "query_type": "single_hop"
+      }
+    },
+    {
+      "uid": "04b5c5ab0cf0130a8f8669a9de6eb1da2238e026_1",
+      "query": "How is in-situ snow depth determined to be \"snow\"?",
+      "reference_answer": "If SD>0cm then ”snow” else ”no snow\".",
+      "meta_info": {
+        "file_name": "04b5c5ab0cf0130a8f8669a9de6eb1da2238e026.pdf",
+        "reference_page": [
+          4
+        ],
+        "source_type": "2d_layout",
+        "query_type": "single_hop"
+      }
+    },
+    {
+      "uid": "0046a62271522f82bccb449a6da2a2c3b3438d6f_0",
+      "query": "What are the classes scheduled for Monday in the Autumn 1 - Year 4's timetable at Greenlands Community Primary School?",
+      "reference_answer": "SPAG, English, Assembly, Maths",
+      "meta_info": {
+        "file_name": "0046a62271522f82bccb449a6da2a2c3b3438d6f.pdf",
+        "reference_page": [
+          5
+        ],
+        "source_type": "table",
+        "query_type": "single_hop"
+      }
+    },
+    {
+      "uid": "034a1a1dd2c6d0d58c3c9c95754f33fd786527a1_3",
+      "query": "What are the Experiential Training Components mentioned in the SoundLeadership program by SoundStrategies?",
+      "reference_answer": "Songwriting,Freestyle Rapping,Performance Improvisation,Breakout Groups,Rapid Iteration.",
+      "meta_info": {
+        "file_name": "034a1a1dd2c6d0d58c3c9c95754f33fd786527a1.pdf",
+        "reference_page": [
+          9
+        ],
+        "source_type": "2d_layout",
+        "query_type": "single_hop"
+      }
+    },
+    {
+      "uid": "034a1a1dd2c6d0d58c3c9c95754f33fd786527a1_1",
+      "query": "What is the purpose of the Innovation Freestyle workshop offered by SoundStrategies?",
+      "reference_answer": "Teach participants how to tap into their creativity, rapidly create solutions, and manage uncertainty, ambiguity, and risk aversion. This workshop fuels a mindset that fosters innovative thinking and adaptability.",
+      "meta_info": {
+        "file_name": "034a1a1dd2c6d0d58c3c9c95754f33fd786527a1.pdf",
+        "reference_page": [
+          4
+        ],
+        "source_type": "2d_layout",
+        "query_type": "single_hop"
+      }
+    },
+    {
+      "uid": "046ab04bd04d4671ad4a37f44281444f3882b714_3",
+      "query": "What is the average number of flights per day for IGA Istanbul Airport during the week of 8-14 April as shown in the EUROCONTROL Top 10 Busiest Airports report?",
+      "reference_answer": "641",
+      "meta_info": {
+        "file_name": "046ab04bd04d4671ad4a37f44281444f3882b714.pdf",
+        "reference_page": [
+          3
+        ],
+        "source_type": "table",
+        "query_type": "multi_hop"
+      }
+    },
+    {
+      "uid": "035f7ae44821cbb6191454cffc3a81cbc5cfc9d5_0",
+      "query": "What are quant's predictive tools mentioned in the quant Global Research (qGR) framework?",
+      "reference_answer": "Qualitative, Quantative, Behavioural",
+      "meta_info": {
+        "file_name": "035f7ae44821cbb6191454cffc3a81cbc5cfc9d5.pdf",
+        "reference_page": [
+          3
+        ],
+        "source_type": "2d_layout",
+        "query_type": "single_hop"
+      }
+    },
+    {
+      "uid": "034a1a1dd2c6d0d58c3c9c95754f33fd786527a1_2",
+      "query": "What is the purpose of The Diss Record workshop in the SoundStrategies offerings?",
+      "reference_answer": "Help teams articulate their organization's unique position in the marketplace, differentiating themselves from competitors. This exercise sharpens awareness of what sets the team apart from the rest.",
+      "meta_info": {
+        "file_name": "034a1a1dd2c6d0d58c3c9c95754f33fd786527a1.pdf",
+        "reference_page": [
+          5
+        ],
+        "source_type": "2d_layout",
+        "query_type": "single_hop"
+      }
+    },
+    {
+      "uid": "03d43f2433d81ffb6a31706a4b30684459b72a54_0",
+      "query": "What percentage increase in voter reach does using radio provide according to the National Nielsen Media Impact August 2019 campaign?",
+      "reference_answer": "41%",
+      "meta_info": {
+        "file_name": "03d43f2433d81ffb6a31706a4b30684459b72a54.pdf",
+        "reference_page": [
+          3
+        ],
+        "source_type": "chart",
+        "query_type": "multi_hop"
+      }
+    },
+    {
+      "uid": "03d43f2433d81ffb6a31706a4b30684459b72a54_2",
+      "query": "What is the radio programme scheduled Monday - Friday from 1:00 AM to 6:00 AM on the network lineup for WJFN, WJFV, WMLB, WCNS, and WXJX?",
+      "reference_answer": "Red Eye Radio",
+      "meta_info": {
+        "file_name": "03d43f2433d81ffb6a31706a4b30684459b72a54.pdf",
+        "reference_page": [
+          6
+        ],
+        "source_type": "text",
+        "query_type": "single_hop"
+      }
+    },
+    {
+      "uid": "03d43f2433d81ffb6a31706a4b30684459b72a54_1",
+      "query": "What is the platform with the highest percentage increase of programmes optimised with radio according to the John Fredericks Media Network 2023 Sales Media Kit?",
+      "reference_answer": "CROSS-OVER",
+      "meta_info": {
+        "file_name": "03d43f2433d81ffb6a31706a4b30684459b72a54.pdf",
+        "reference_page": [
+          3
+        ],
+        "source_type": "chart",
+        "query_type": "multi_hop"
+      }
+    },
+    {
+      "uid": "03d43f2433d81ffb6a31706a4b30684459b72a54_3",
+      "query": "What is the number of Twitter impressions mentioned in the John Fredericks Media Network 2023 Sales Media Kit?",
+      "reference_answer": "518,300",
+      "meta_info": {
+        "file_name": "03d43f2433d81ffb6a31706a4b30684459b72a54.pdf",
+        "reference_page": [
+          11
+        ],
+        "source_type": "2d_layout",
+        "query_type": "multi_hop"
+      }
+    },
+    {
+      "uid": "00d8d22ded241c20c75d49578359057cd25739d1_3",
+      "query": "According to Table 2 in the Slovenian Renal Replacement Therapy Registry: 2006 Annual Report, which treatment modality has the highest number of patients?",
+      "reference_answer": "Hemodialysis",
+      "meta_info": {
+        "file_name": "00d8d22ded241c20c75d49578359057cd25739d1.pdf",
+        "reference_page": [
+          7
+        ],
+        "source_type": "table",
+        "query_type": "multi_hop"
+      }
+    },
+    {
+      "uid": "00d8d22ded241c20c75d49578359057cd25739d1_2",
+      "query": "Which condition had the smallest representation in the chart according to Figure 2 in the Slovenian Renal Replacement Therapy Registry: 2006 Annual Report?",
+      "reference_answer": "DM type 1",
+      "meta_info": {
+        "file_name": "00d8d22ded241c20c75d49578359057cd25739d1.pdf",
+        "reference_page": [
+          6
+        ],
+        "source_type": "chart",
+        "query_type": "multi_hop"
+      }
+    },
+    {
+      "uid": "00d8d22ded241c20c75d49578359057cd25739d1_1",
+      "query": "What percentage of patients had DM type 2 as their primary renal disease according to Figure 2 in the Slovenian Renal Replacement Therapy Registry: 2006 Annual Report?",
+      "reference_answer": "22%",
+      "meta_info": {
+        "file_name": "00d8d22ded241c20c75d49578359057cd25739d1.pdf",
+        "reference_page": [
+          10
+        ],
+        "source_type": "chart",
+        "query_type": "multi_hop"
+      }
+    },
+    {
+      "uid": "00d8d22ded241c20c75d49578359057cd25739d1_4",
+      "query": "What percentage of patients who received kidney transplants were male?",
+      "reference_answer": "57%",
+      "meta_info": {
+        "file_name": "00d8d22ded241c20c75d49578359057cd25739d1.pdf",
+        "reference_page": [
+          7
+        ],
+        "source_type": "table",
+        "query_type": "multi_hop"
+      }
+    },
+    {
+      "uid": "03a13137407ae65720369c919743d742ea048c00_2",
+      "query": "Please introduce the process of iteratively developing the Systemigram model as described in the methodology section of the Systems Engineering Research Center presentation by Georgia Tech and The University of Alabama in Huntsville.",
+      "reference_answer": "1.Identifies key actors, activities, enablers and barriers to change that drive desired system outcomes.\n2.From interviews, develop a series of narratives.\n3.Get additional feedback from stakeholders during workshop.",
+      "meta_info": {
+        "file_name": "03a13137407ae65720369c919743d742ea048c00.pdf",
+        "reference_page": [
+          11
+        ],
+        "source_type": "2d_layout",
+        "query_type": "single_hop"
+      }
+    },
+    {
+      "uid": "00d8d22ded241c20c75d49578359057cd25739d1_0",
+      "query": "How many renal centers are there in Slovenia as of December 31, 2006, according to the Slovenian Renal Replacement Therapy Registry 2006 Annual Report?",
+      "reference_answer": "21",
+      "meta_info": {
+        "file_name": "00d8d22ded241c20c75d49578359057cd25739d1.pdf",
+        "reference_page": [
+          6
+        ],
+        "source_type": "2d_layout",
+        "query_type": "multi_hop"
+      }
+    },
+    {
+      "uid": "034a1a1dd2c6d0d58c3c9c95754f33fd786527a1_0",
+      "query": "What is experiential learning release in the context of #SoundLeadership and SoundStrategies, as described in the #SoundLeadership Solution?",
+      "reference_answer": "Through hands-on activities set to the rhythm of hip-hop, participants immerse themselves in learning experiences that accelerate understanding, retention, and application of critical skills.",
+      "meta_info": {
+        "file_name": "034a1a1dd2c6d0d58c3c9c95754f33fd786527a1.pdf",
+        "reference_page": [
+          3
+        ],
+        "source_type": "2d_layout",
+        "query_type": "single_hop"
+      }
+    }
+  ]
+}

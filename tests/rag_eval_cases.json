@@ -1,0 +1,162 @@
+[
+  {
+    "id": "resume_education",
+    "category": "事实检索",
+    "question": "根据《个人简历-LLM应用》，候选人的硕士和本科分别就读哪所学校、什么专业？",
+    "sources": [
+      "个人简历-LLM应用.pdf"
+    ],
+    "reference": "硕士：上海理工大学，计算机技术；本科：金陵科技学院，软件工程。",
+    "checks": [
+      [
+        "上海理工大学"
+      ],
+      [
+        "计算机技术"
+      ],
+      [
+        "金陵科技学院"
+      ],
+      [
+        "软件工程"
+      ]
+    ]
+  },
+  {
+    "id": "resume_project",
+    "category": "项目细节",
+    "question": "简历中基于 LLaMA 与 RAG 的知识图谱补全项目使用哪些数据集验证？MRR 和 Hit@K 提升幅度是多少？",
+    "sources": [
+      "个人简历-LLM应用.pdf"
+    ],
+    "reference": "FB15K-237、WN18RR；MRR 与 Hit@K 提升 10%-20% 不等。",
+    "checks": [
+      [
+        "FB15K-237"
+      ],
+      [
+        "WN18RR"
+      ],
+      [
+        "10%"
+      ],
+      [
+        "20%"
+      ]
+    ]
+  },
+  {
+    "id": "hadoop_ports",
+    "category": "事实检索",
+    "question": "根据《大数据Hadoop快速实践指南v1.0》，Resource Manager 和 Node Manager 的监控页面分别使用什么端口？",
+    "sources": [
+      "大数据Hadoop快速实践指南v1.0.pdf"
+    ],
+    "reference": "Resource Manager：8088；Node Manager：8042。",
+    "checks": [
+      [
+        "8088"
+      ],
+      [
+        "8042"
+      ]
+    ]
+  },
+  {
+    "id": "hadoop_upload",
+    "category": "代码检索",
+    "question": "根据 Hadoop 指南的上传文件章节，上传本地 file.txt 使用哪个 Java API 方法？任务描述与代码中的 HDFS 目标目录是否一致？分别是什么？",
+    "sources": [
+      "大数据Hadoop快速实践指南v1.0.pdf"
+    ],
+    "reference": "copyFromLocalFile；不一致：任务描述为 /tmp/hdfs_data，代码中 Path 为 /tmp/java_data/。",
+    "checks": [
+      [
+        "copyFromLocalFile"
+      ],
+      [
+        "/tmp/hdfs_data"
+      ],
+      [
+        "/tmp/java_data"
+      ],
+      [
+        "不一致",
+        "不同",
+        "差异"
+      ]
+    ]
+  },
+  {
+    "id": "paper_modules",
+    "category": "图文内容",
+    "question": "根据知识图谱补全论文的 SSA-KGC 框架说明，三个核心模块是什么？在哪三个数据集上进行实验？",
+    "sources": [
+      "基于语义-结构信息自适应融合的知识图谱补全模型.docx"
+    ],
+    "reference": "语义嵌入模块、结构嵌入模块、语义-结构融合模块；WN18RR、FB15k-237、UMLS。",
+    "checks": [
+      [
+        "语义嵌入"
+      ],
+      [
+        "结构嵌入"
+      ],
+      [
+        "语义-结构融合",
+        "语义结构融合",
+        "语义与结构融合"
+      ],
+      [
+        "WN18RR"
+      ],
+      [
+        "FB15k-237"
+      ],
+      [
+        "UMLS"
+      ]
+    ]
+  },
+  {
+    "id": "cross_document",
+    "category": "跨文档检索",
+    "question": "对比简历中 LLaMA 与 RAG 知识图谱补全项目和 SSA-KGC 论文：它们共同使用了哪些评估数据集？论文额外使用哪个数据集？",
+    "sources": [
+      "个人简历-LLM应用.pdf",
+      "基于语义-结构信息自适应融合的知识图谱补全模型.docx"
+    ],
+    "reference": "共同使用 FB15k-237、WN18RR；论文还使用 UMLS。",
+    "checks": [
+      [
+        "FB15k-237"
+      ],
+      [
+        "WN18RR"
+      ],
+      [
+        "UMLS"
+      ]
+    ]
+  },
+  {
+    "id": "unknown_salary",
+    "category": "无答案测试",
+    "question": "只依据这三份文档，候选人要求的月薪具体是多少元？没有明确金额就直接说明无法确定，不要根据学历或经验猜测。",
+    "sources": [],
+    "reference": "文档没有提供具体期望月薪，无法确定。",
+    "checks": [
+      [
+        "未提及",
+        "未提供",
+        "没有提供",
+        "未明确",
+        "未说明",
+        "无法确定",
+        "没有明确",
+        "未给出"
+      ]
+    ],
+    "forbidden_regex": "\\d[\\d,，]*(?:\\.\\d+)?\\s*(?:万元|万/月|元/月|元每月|元|k/月)"
+  }
+]

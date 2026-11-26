@@ -1,0 +1,7 @@
+# Install from the project root in your own virtual environment.
+-e .
+mineru[core]==3.4.1
+pdftext==0.6.3
+openai
+python-dotenv
+sentence-transformers==5.1.2

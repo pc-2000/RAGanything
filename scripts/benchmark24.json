@@ -1,0 +1,23 @@
+{
+  "version": "benchmark24-v1",
+  "chunk_tokens": 512,
+  "embedding_model": "BAAI/bge-m3",
+  "reranker_model": "BAAI/bge-reranker-v2-m3",
+  "reranker_max_length": 768,
+  "reranker_batch_size": 4,
+  "embedding_batch_size": 8,
+  "llm_concurrency": 4,
+  "api_budget_usd": 10.0,
+  "max_generation_tokens": 512,
+  "max_extraction_tokens": 2048,
+  "max_visual_tokens": 1024,
+  "max_gleaning": 0,
+  "candidate_k": [12, 24],
+  "final_k": [6, 12],
+  "graph_top_k": 20,
+  "answer_context_tokens": 5000,
+  "price_usd_per_million_peak": {"input_miss": 0.3, "input_hit": 0.006, "output": 1.2},
+  "price_source": "https://api-docs.deepseek.com/quick_start/pricing/",
+  "price_checked": "2026-10-19",
+  "notes": "Conservative peak-rate estimate, not an invoice. Corpus and dev/test split are frozen before retrieval."
+}

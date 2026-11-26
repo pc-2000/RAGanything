@@ -1,0 +1,575 @@
+{
+  "status": "selected_only_not_ingested_or_evaluated",
+  "seed": 20261020,
+  "draws": 50000,
+  "source_directory": "F:\\浏览器下载\\vidoseek_pdf_document\\pdf",
+  "annotation_path": "F:\\浏览器下载\\vidoseek.json",
+  "annotation_sha256": "ca4949bfc16231d129cd7565f20e07683854ab5aa8d05f05a86a12a9b71a7fab",
+  "source_summary": {
+    "documents": 292,
+    "pages": 5385,
+    "questions": 1142,
+    "source_types": {
+      "table": 175,
+      "2d_layout": 730,
+      "chart": 157,
+      "text": 80
+    },
+    "query_types": {
+      "multi_hop": 497,
+      "single_hop": 645
+    }
+  },
+  "eligible_documents": 228,
+  "summary": {
+    "documents": 15,
+    "pages": 270,
+    "questions": 67,
+    "source_types": {
+      "chart": 13,
+      "text": 10,
+      "2d_layout": 28,
+      "table": 16
+    },
+    "query_types": {
+      "multi_hop": 33,
+      "single_hop": 34
+    }
+  },
+  "policy": {
+    "documents": 15,
+    "document_pages": [
+      12,
+      24
+    ],
+    "total_pages": [
+      240,
+      300
+    ],
+    "minimum_questions": 60,
+    "target_source_proportions": {
+      "text": 0.15,
+      "table": 0.25,
+      "chart": 0.2,
+      "2d_layout": 0.4
+    },
+    "target_multi_hop_proportion": 0.45,
+    "uses_reference_answers_or_predictions_for_selection": false,
+    "note": "Category-balanced diagnostic subset, not an official/full benchmark score. Reference pages are preserved without conversion; physical page alignment must be verified before scoring. No dev/test QA split assigned yet."
+  },
+  "documents": [
+    {
+      "file": "00362e0c00ff5aaff038a11f970f2c0c35addd1e.pdf",
+      "pages": 20,
+      "bytes": 1630589,
+      "title": "RIPE 73\u0001\nClosing Plenary\n28 October 2016\nHans Petter Holen Hans Petter Holen, Closing Plenary, RIPE 73, 28 October 2016\nRIPE 73 Attendance\n630  \nattendees checked in!\n2",
+      "native_text_first2_chars": 168,
+      "questions": 5,
+      "sources": {
+        "chart": 5
+      },
+      "hops": {
+        "multi_hop": 5
+      },
+      "evidence_pages": [
+        [
+          7
+        ],
+        [
+          4
+        ],
+        [
+          7
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ]
+      ],
+      "sha256": "b012def4b313f7fc8f9fad20e8273ad02ea062caafea6571c3f7a6ef2ae2c868",
+      "source_path": "F:\\浏览器下载\\vidoseek_pdf_document\\pdf\\00362e0c00ff5aaff038a11f970f2c0c35addd1e.pdf",
+      "title_excerpt": "RIPE 73\u0001 Closing Plenary 28 October 2016 Hans Petter Holen Hans Petter Holen, Closing Plenary, RIPE 73, 28 October 2016 RIPE 73 Attendance 630 attendees checked in! 2"
+    },
+    {
+      "file": "0046a62271522f82bccb449a6da2a2c3b3438d6f.pdf",
+      "pages": 13,
+      "bytes": 2966388,
+      "title": "Welcome to Year 4  Meet the staff•Miss Kyne(Teacher)•Miss Kinvig(TA) \n•Mrs McGuire (Mentor)•Miss Langan(RE/Thursday)•Team Theme (PE)\n",
+      "native_text_first2_chars": 132,
+      "questions": 4,
+      "sources": {
+        "text": 1,
+        "2d_layout": 1,
+        "table": 2
+      },
+      "hops": {
+        "multi_hop": 1,
+        "single_hop": 3
+      },
+      "evidence_pages": [
+        [
+          10
+        ],
+        [
+          7
+        ],
+        [
+          5
+        ],
+        [
+          5
+        ]
+      ],
+      "sha256": "02b37d7d352e71f81896873b2895f18e49cd750b8ddb9773ccf119b81986f6bb",
+      "source_path": "F:\\浏览器下载\\vidoseek_pdf_document\\pdf\\0046a62271522f82bccb449a6da2a2c3b3438d6f.pdf",
+      "title_excerpt": "Welcome to Year 4 Meet the staff•Miss Kyne(Teacher)•Miss Kinvig(TA) •Mrs McGuire (Mentor)•Miss Langan(RE/Thursday)•Team Theme (PE)"
+    },
+    {
+      "file": "00635dc8c9b99e2c839ade4ee486b54a1bf70a67.pdf",
+      "pages": 20,
+      "bytes": 3172835,
+      "title": "Liver Transplantation for Alcohol-Associated Liver DiseaseNorthern California Society for Clinical Gastroenterology (NCSCG)Liver SymposiumAllison Kwong MDSaturday, Jan 29, 2022 Spectrum of ALD\n¡Steatosis (“fatty liver”)¡Steatohepatitis (“alcoholic hepatitis”)¡Fibrosis¡Cirrhosis",
+      "native_text_first2_chars": 278,
+      "questions": 6,
+      "sources": {
+        "chart": 1,
+        "2d_layout": 3,
+        "table": 2
+      },
+      "hops": {
+        "multi_hop": 5,
+        "single_hop": 1
+      },
+      "evidence_pages": [
+        [
+          3
+        ],
+        [
+          9
+        ],
+        [
+          2
+        ],
+        [
+          14
+        ],
+        [
+          11
+        ],
+        [
+          13
+        ]
+      ],
+      "sha256": "d332eed9e653506a98cc018af7441fb1e39ca6169c321ccf4efa57728f847ef1",
+      "source_path": "F:\\浏览器下载\\vidoseek_pdf_document\\pdf\\00635dc8c9b99e2c839ade4ee486b54a1bf70a67.pdf",
+      "title_excerpt": "Liver Transplantation for Alcohol-Associated Liver DiseaseNorthern California Society for Clinical Gastroenterology (NCSCG)Liver SymposiumAllison Kwong MDSaturday, Jan 29, 2022 Spectrum of ALD ¡Steatosis (“fatty liver”)¡Steatohepatitis (“al"
+    },
+    {
+      "file": "00d8d22ded241c20c75d49578359057cd25739d1.pdf",
+      "pages": 23,
+      "bytes": 1925790,
+      "title": "20 06 ANNUALREPORT \nTheSlovenianSocietyofNephrology \nSlovenianRenalReplacementTherapyRegistry \n Ljubljana,September2008 \n20 06ANNUALREPORT \nTheSlovenianSocietyofNephrology \nSlovenianRenalReplacementTherapyRegistry \n",
+      "native_text_first2_chars": 213,
+      "questions": 5,
+      "sources": {
+        "table": 2,
+        "chart": 2,
+        "2d_layout": 1
+      },
+      "hops": {
+        "multi_hop": 5
+      },
+      "evidence_pages": [
+        [
+          7
+        ],
+        [
+          6
+        ],
+        [
+          10
+        ],
+        [
+          7
+        ],
+        [
+          6
+        ]
+      ],
+      "sha256": "6c6fb94ac4e9272c9b4d557c67bfb7d3ecba79e896795d32efa778af682c7dca",
+      "source_path": "F:\\浏览器下载\\vidoseek_pdf_document\\pdf\\00d8d22ded241c20c75d49578359057cd25739d1.pdf",
+      "title_excerpt": "20 06 ANNUALREPORT TheSlovenianSocietyofNephrology SlovenianRenalReplacementTherapyRegistry Ljubljana,September2008 20 06ANNUALREPORT TheSlovenianSocietyofNephrology SlovenianRenalReplacementTherapyRegistry"
+    },
+    {
+      "file": "020bcb3e110f77717003542c1d705ccb7f551ea0.pdf",
+      "pages": 16,
+      "bytes": 4151591,
+      "title": "source: https://doi.org/10.7892/boris.44677 | downloaded: 21.1.2024\nFritsche et al.     I     IAG Scientific  Assembly 2013     |     Potsdam 05.09.2013 \nFakultät Umweltwissenschaften | Professur für Geodätische Erdsystemforschung \nSession 1.2a Strength, Weakness, Modeling Standards and \n  Processing Strategies of Space Geodetic Techniques \n \nImpact of GLONASS in a rigorous combination with GPS \n \nM. Fritsche(1), C. Rodriguez-Solano(2), P. Steigenberger(2), K. Sosnica(3), \nK. Wang(4), R. Dietrich(1), U. Hugentobler(2), R. Dach(3), M. Rothacher(4) \n \n (1) Technische Universität Dresden, Germany \n (2) Technische Universität München, Germany \n (3) AIUB, Universität Bern, Switzerland \n (4) Eidge",
+      "native_text_first2_chars": 1083,
+      "questions": 6,
+      "sources": {
+        "text": 3,
+        "table": 3
+      },
+      "hops": {
+        "single_hop": 3,
+        "multi_hop": 3
+      },
+      "evidence_pages": [
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          7
+        ],
+        [
+          3
+        ],
+        [
+          7
+        ],
+        [
+          7
+        ]
+      ],
+      "sha256": "534b88414a450713f58f44ec9ffca98b49452dd5cb54c9d53eb00a1847a3f406",
+      "source_path": "F:\\浏览器下载\\vidoseek_pdf_document\\pdf\\020bcb3e110f77717003542c1d705ccb7f551ea0.pdf",
+      "title_excerpt": "source: https://doi.org/10.7892/boris.44677 | downloaded: 21.1.2024 Fritsche et al. I IAG Scientific Assembly 2013 | Potsdam 05.09.2013 Fakultät Umweltwissenschaften | Professur für Geodätische Erdsystemforschung Session 1.2a Strength, Weak"
+    },
+    {
+      "file": "029bee9c16e36444109f4e8e4eedf938e6b1c170.pdf",
+      "pages": 19,
+      "bytes": 2217478,
+      "title": "1414thth International SuperComputing Camp International SuperComputing Camp\nhttps://sc-camp.orghttps://sc-camp.org\nInstalling Scientific Software on HPC\nwith EasyBuild\nSC-Camp 2023SC-Camp 2023\nCartagena, ColombiaCartagena, Colombia\nMay 14-20, 2023May 14-20, 2023\nXavier Besseron\nUniversity of Luxembourg\nLuXDEM Research Team\nhttps://luxdem.uni.lu\n 2X. Besseron              Installing Scientific Software with EasyBuild SC-Camp 2023\nOutline\n● Part 1: Short Introduction to EasyBuild\n● Part 2: EasyBuild at work\nThis tutorial is based on EasyBuild tutorials available at \nhttp://tutorial.easybuild.io/.",
+      "native_text_first2_chars": 602,
+      "questions": 3,
+      "sources": {
+        "2d_layout": 2,
+        "text": 1
+      },
+      "hops": {
+        "single_hop": 3
+      },
+      "evidence_pages": [
+        [
+          4
+        ],
+        [
+          7
+        ],
+        [
+          6
+        ]
+      ],
+      "sha256": "0962f9391c9209400e082e34a6412b12959ee3b3e75b4b141d40888ec53e3b7e",
+      "source_path": "F:\\浏览器下载\\vidoseek_pdf_document\\pdf\\029bee9c16e36444109f4e8e4eedf938e6b1c170.pdf",
+      "title_excerpt": "1414thth International SuperComputing Camp International SuperComputing Camp https://sc-camp.orghttps://sc-camp.org Installing Scientific Software on HPC with EasyBuild SC-Camp 2023SC-Camp 2023 Cartagena, ColombiaCartagena, Colombia May 14-"
+    },
+    {
+      "file": "034a1a1dd2c6d0d58c3c9c95754f33fd786527a1.pdf",
+      "pages": 12,
+      "bytes": 3612035,
+      "title": "#SoundLeadership\nExperiential Learning For Business Leaders \nhttps://getsoundstrategies.com\n The Challenge: Traditional Training \nStagnant approach: \nConventional training \nmethodologies often \nlack the dynamism \nand creativity required \nto engage the minds \ndriving today's \ninnovative firms.\nDisconnection with \na new workforce: \nMillennials and \npost-millennials, \nmaking up over \n40% of the \nworkforce, seek \nmore immersive and \nexperiential learning \nexperiences, \nsomething \ntraditional methods \ncan't provide.\nThe same old song: \nThe importance of \ndiversity, equity, and \ninclusion demands a \nfresh approach to \ntraining, yet many \norganizations \nstruggle to move \nbeyond one-size-\nfits-all s",
+      "native_text_first2_chars": 1084,
+      "questions": 4,
+      "sources": {
+        "2d_layout": 4
+      },
+      "hops": {
+        "single_hop": 4
+      },
+      "evidence_pages": [
+        [
+          9
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          3
+        ]
+      ],
+      "sha256": "fcff32b33b3ed76c8125995481a32dc66db9f97e0bc8521e057468730b0cf0e7",
+      "source_path": "F:\\浏览器下载\\vidoseek_pdf_document\\pdf\\034a1a1dd2c6d0d58c3c9c95754f33fd786527a1.pdf",
+      "title_excerpt": "#SoundLeadership Experiential Learning For Business Leaders https://getsoundstrategies.com The Challenge: Traditional Training Stagnant approach: Conventional training methodologies often lack the dynamism and creativity required to engage "
+    },
+    {
+      "file": "035f7ae44821cbb6191454cffc3a81cbc5cfc9d5.pdf",
+      "pages": 20,
+      "bytes": 1965481,
+      "title": " © quant \nquant Mutual Fund “Schemes” \nPowered by VLRT framework | Dynamic way of Money Management \n  © quant \nAbout | quant Mutual Fund \n2 \nIncorporated in 1996, quant Mutual Fund is one \nof the oldest mutual funds in India with a legacy \nof over 23 years in the Indian asset management \nindustry. Having been one of the oldest asset \nmanagement firms in the space, we bring a \nplethora of experience and knowledge to the \ntable  \n  \nOur VLRT Framework is a combination of four \nelements, namely: Valuation Analytics, Liquidity \nAnalytics, Risk Appetite Analytics and Timing. At \nquant mutual, we believe in a dynamic style of \nmoney management. We combine qualitative \n(fundamental) analysis with L",
+      "native_text_first2_chars": 1426,
+      "questions": 5,
+      "sources": {
+        "2d_layout": 4,
+        "table": 1
+      },
+      "hops": {
+        "single_hop": 5
+      },
+      "evidence_pages": [
+        [
+          10
+        ],
+        [
+          11
+        ],
+        [
+          7
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ]
+      ],
+      "sha256": "5729c27aa1ab98f4fc6e27868d726ec99bb9f3edc1823a8e2138971639f4ce66",
+      "source_path": "F:\\浏览器下载\\vidoseek_pdf_document\\pdf\\035f7ae44821cbb6191454cffc3a81cbc5cfc9d5.pdf",
+      "title_excerpt": "© quant quant Mutual Fund “Schemes” Powered by VLRT framework | Dynamic way of Money Management © quant About | quant Mutual Fund 2 Incorporated in 1996, quant Mutual Fund is one of the oldest mutual funds in India with a legacy of over 23 "
+    },
+    {
+      "file": "03a13137407ae65720369c919743d742ea048c00.pdf",
+      "pages": 17,
+      "bytes": 1471104,
+      "title": "RT-182: Enterprise Systems-of-Systems Model \nfor Digital Thread Enabled Acquisition\nSponsor: DASD(SE)\nBy\nDr. Chris Paredis and Tom McDermott\n9th Annual SERC Sponsor Research Review\nNovember 8, 2017\nFHI 360 CONFERENCE CENTER\n1825 Connecticut Avenue NW, 8th Floor\nWashington, DC 20009\nwww.sercuarc.org 2\nProject Overview\n• Objective\n―Develop an enterprise transformation model that can be used to provide \ninsight into Digital Engineering and its impact on defense acquisition\n• Project team\n―Chris Paredis, Georgia Tech (PI)\n―Tom McDermott, Georgia Tech (co-PI)\n―Paul Collopy, University of Alabama, Huntsville (co-PI)\n―Molly Nadolski, Georgia Tech (faculty researcher)\n• Timeline\n―July 14, 2017 throu",
+      "native_text_first2_chars": 761,
+      "questions": 3,
+      "sources": {
+        "2d_layout": 3
+      },
+      "hops": {
+        "single_hop": 3
+      },
+      "evidence_pages": [
+        [
+          6
+        ],
+        [
+          5
+        ],
+        [
+          11
+        ]
+      ],
+      "sha256": "e424ee320a3184c8429d3eea323249ba5b584dd1e45e59248b50ea3df11e92d8",
+      "source_path": "F:\\浏览器下载\\vidoseek_pdf_document\\pdf\\03a13137407ae65720369c919743d742ea048c00.pdf",
+      "title_excerpt": "RT-182: Enterprise Systems-of-Systems Model for Digital Thread Enabled Acquisition Sponsor: DASD(SE) By Dr. Chris Paredis and Tom McDermott 9th Annual SERC Sponsor Research Review November 8, 2017 FHI 360 CONFERENCE CENTER 1825 Connecticut "
+    },
+    {
+      "file": "03d43f2433d81ffb6a31706a4b30684459b72a54.pdf",
+      "pages": 17,
+      "bytes": 2936947,
+      "title": "The John Fredericks Media Network\n2023 SALES MEDIA KIT (V072023)\n Why Radio?\n",
+      "native_text_first2_chars": 76,
+      "questions": 4,
+      "sources": {
+        "chart": 2,
+        "text": 1,
+        "2d_layout": 1
+      },
+      "hops": {
+        "multi_hop": 3,
+        "single_hop": 1
+      },
+      "evidence_pages": [
+        [
+          3
+        ],
+        [
+          6
+        ],
+        [
+          3
+        ],
+        [
+          11
+        ]
+      ],
+      "sha256": "aa1b65e60f223f7a6cff197e614cee44c1694547ee8a52340b6c1b250622357d",
+      "source_path": "F:\\浏览器下载\\vidoseek_pdf_document\\pdf\\03d43f2433d81ffb6a31706a4b30684459b72a54.pdf",
+      "title_excerpt": "The John Fredericks Media Network 2023 SALES MEDIA KIT (V072023) Why Radio?"
+    },
+    {
+      "file": "046ab04bd04d4671ad4a37f44281444f3882b714.pdf",
+      "pages": 24,
+      "bytes": 5746665,
+      "title": "15 April 2021\nCOVID 19\nEUROCONTROL\nComprehensive AssessmentIMPACT ON\nEUROPEAN AVIATION\nSUPPORTING EUROPEAN AVIATION 1\n Headlines\n 10,945 flights (35% of 2019 levels) on Wednesday 14 April 2021, decreasing over 2 \nweeks (-8%) but stable over 1 week (Wednesday 7 April 2021).\n Traffic is levelling off after the Easter break period. Flows between North-West Europe \nand Spain/Italy are recording declines (over 2 weeks).\n Highest decreases for Germany, France, Spain and Turkey. Increase for Italy (domestic).\n Highest decreases for Vueling (-55%), Turkish (-9%), Lufthansa (-17%) and Wizz (-44%). \nIncreases for Alitalia (+32%), Ryanair(+15%) and Eurowings (+27%).\n Domestic traffic vs 2019: Euro",
+      "native_text_first2_chars": 1192,
+      "questions": 6,
+      "sources": {
+        "chart": 1,
+        "text": 2,
+        "2d_layout": 2,
+        "table": 1
+      },
+      "hops": {
+        "multi_hop": 6
+      },
+      "evidence_pages": [
+        [
+          2
+        ],
+        [
+          2
+        ],
+        [
+          4
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ]
+      ],
+      "sha256": "40debe740bf167147185bb3803a3131fa15a560997a05d5e061a2dd58221ffb4",
+      "source_path": "F:\\浏览器下载\\vidoseek_pdf_document\\pdf\\046ab04bd04d4671ad4a37f44281444f3882b714.pdf",
+      "title_excerpt": "15 April 2021 COVID 19 EUROCONTROL Comprehensive AssessmentIMPACT ON EUROPEAN AVIATION SUPPORTING EUROPEAN AVIATION 1 Headlines  10,945 flights (35% of 2019 levels) on Wednesday 14 April 2021, decreasing over 2 weeks (-8%) but stable over "
+    },
+    {
+      "file": "04787b8b2a5d62fdd928d716356ca6c3e7554251.pdf",
+      "pages": 19,
+      "bytes": 3574995,
+      "title": "© 2017  Seagate, Inc.          All Rights Reserved. 1 \nAccelerating \nSpectrum Scale \nwith a Intelligent IO \nManager   \n \n \n \n \nRay Coetzee \nPre-Sales Architect \nSeagate Systems Group, HPC \n © 2017  Seagate, Inc.          All Rights Reserved. 2 \nFlash accelerators \n› 24 x 8 TB drives \n› Dual Controllers \nClusterStor: Lustre, Spectrum Scale and Object \nVertically Integrated: From the RAW media, to the fastest systems in the world \nG200,G300/N with ISS \n› Up to 360 GB/s per rack \n› IBM SS 4.2 \nL300/N Lustre System \n› Up to 360 GB/s per rack \n› Lustre 2.5 / 2.7 \nA200 - Object Store  \n› Tiered Archive \n› More than 5 PB per rack \nSP-3424 \nSecure Lustre \n› Up to 60 GB/s per rack \n› Lustre 2.5 on SE",
+      "native_text_first2_chars": 1065,
+      "questions": 4,
+      "sources": {
+        "2d_layout": 2,
+        "chart": 1,
+        "table": 1
+      },
+      "hops": {
+        "single_hop": 3,
+        "multi_hop": 1
+      },
+      "evidence_pages": [
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          7
+        ],
+        [
+          5
+        ]
+      ],
+      "sha256": "8636f47b3faf90c00eec7e8c642f39dd7f412967a2b1129d1f2cf2ef355ab6b2",
+      "source_path": "F:\\浏览器下载\\vidoseek_pdf_document\\pdf\\04787b8b2a5d62fdd928d716356ca6c3e7554251.pdf",
+      "title_excerpt": "© 2017 Seagate, Inc. All Rights Reserved. 1 Accelerating Spectrum Scale with a Intelligent IO Manager Ray Coetzee Pre-Sales Architect Seagate Systems Group, HPC © 2017 Seagate, Inc. All Rights Reserved. 2 Flash accelerators › 24 x 8 TB driv"
+    },
+    {
+      "file": "048ce9cbabf9b58c9764e8be143b7196b5478ac1.pdf",
+      "pages": 13,
+      "bytes": 1635125,
+      "title": " Flossie's Bed & Breakfast offers a complete\nSoweto experience to overseas tourists and\nSouth African guests alike. Hostess, Florence\n\"Flossie\" Mondi, promises you a memorable\nstay, with pampering and comfort while you\nrelax and enjoy all the fuin-filled interactions\nand entertainment Soweto has to offer. \n \nFlossie's bed & breakfast is in an area that is\nrich in culture and history. Flossie and her staff\nshare their culture and heritage on the daily\ntours, which enables guests to observe and\nexperience life in Soweto first hand\nABOUT US",
+      "native_text_first2_chars": 542,
+      "questions": 3,
+      "sources": {
+        "2d_layout": 2,
+        "text": 1
+      },
+      "hops": {
+        "single_hop": 3
+      },
+      "evidence_pages": [
+        [
+          3
+        ],
+        [
+          13
+        ],
+        [
+          3
+        ]
+      ],
+      "sha256": "acfa953d8cc5f65125359f64b48374abe20146eff03528be897cc04fb396cd6e",
+      "source_path": "F:\\浏览器下载\\vidoseek_pdf_document\\pdf\\048ce9cbabf9b58c9764e8be143b7196b5478ac1.pdf",
+      "title_excerpt": "Flossie's Bed & Breakfast offers a complete Soweto experience to overseas tourists and South African guests alike. Hostess, Florence \"Flossie\" Mondi, promises you a memorable stay, with pampering and comfort while you relax and enjoy all th"
+    },
+    {
+      "file": "04b5c5ab0cf0130a8f8669a9de6eb1da2238e026.pdf",
+      "pages": 19,
+      "bytes": 3052058,
+      "title": "1\nSnowPEx\nConsortium:\nSNOWPEX\nTHE SATELLITE SNOW PRODUCTS \nINTERCOMPARISON AND EVALUATION \nEXERCISE \nCCN2\nEvaluation of Snow Cover Extent products against in\n-\nsitu snow depth measurements within ESA \nSnowPEx\n+\nEARSeL 10th Workshop on Land ice and Snow, 2023, Bern\nSari Metsämäki, Sakari Väkevä (SYKE)\nThomas Nagler, Gabriele Schwaizer, Lars Keuris (ENVEO)\nKari Luojus, Mikko Moisander, Pinja Venäläinen (FMI)\nColleen Mortimer (ECCC) 2\nValidation of Snow Cover extent products against Snow Depth in situ-\nobservations: examples of the products\nHSAF32 MOD10A1\nIMS01\nCGLOPS FSC",
+      "native_text_first2_chars": 575,
+      "questions": 4,
+      "sources": {
+        "table": 2,
+        "2d_layout": 2
+      },
+      "hops": {
+        "single_hop": 4
+      },
+      "evidence_pages": [
+        [
+          5
+        ],
+        [
+          5
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ],
+      "sha256": "9512273b67034bf3df9fad19a98a118b4ca52d7d7c606edcedee48c42ab43ec7",
+      "source_path": "F:\\浏览器下载\\vidoseek_pdf_document\\pdf\\04b5c5ab0cf0130a8f8669a9de6eb1da2238e026.pdf",
+      "title_excerpt": "1 SnowPEx Consortium: SNOWPEX THE SATELLITE SNOW PRODUCTS INTERCOMPARISON AND EVALUATION EXERCISE CCN2 Evaluation of Snow Cover Extent products against in - situ snow depth measurements within ESA SnowPEx + EARSeL 10th Workshop on Land ice "
+    },
+    {
+      "file": "05431d0c73a506ba1e04ca357b7d8bdbf6efa7f5.pdf",
+      "pages": 18,
+      "bytes": 2659864,
+      "title": "1st Quarter 2017 Webinar Series First Quarter 2017 Investor Presentation\nPlatform Advisor To Investment Programs\n",
+      "native_text_first2_chars": 112,
+      "questions": 5,
+      "sources": {
+        "table": 2,
+        "chart": 1,
+        "2d_layout": 1,
+        "text": 1
+      },
+      "hops": {
+        "multi_hop": 4,
+        "single_hop": 1
+      },
+      "evidence_pages": [
+        [
+          6
+        ],
+        [
+          11
+        ],
+        [
+          5
+        ],
+        [
+          5
+        ],
+        [
+          9
+        ]
+      ],
+      "sha256": "94ba33e66beb88cea05a10c5736be14a401d426b1b0530e3f22c933dc4fa4979",
+      "source_path": "F:\\浏览器下载\\vidoseek_pdf_document\\pdf\\05431d0c73a506ba1e04ca357b7d8bdbf6efa7f5.pdf",
+      "title_excerpt": "1st Quarter 2017 Webinar Series First Quarter 2017 Investor Presentation Platform Advisor To Investment Programs"
+    }
+  ]
+}

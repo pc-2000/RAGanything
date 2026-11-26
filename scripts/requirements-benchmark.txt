@@ -1,0 +1,8 @@
+# Install inside the existing ra environment after requirements-ingest.txt.
+-r requirements-ingest.txt
+pyarrow
+pypdf
+beautifulsoup4
+Pillow
+huggingface-hub
+numpy
