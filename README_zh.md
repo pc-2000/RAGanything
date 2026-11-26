@@ -78,6 +78,34 @@
 
 ---
 
+## 🧩 本仓库额外贡献
+
+本仓库基于上游 [HKUDS/RAG-Anything](https://github.com/HKUDS/RAG-Anything)，在**不改动核心库主算法叙事**的前提下，补齐了可复现实验、本地落地与评测审计能力。主要增量如下：
+
+### 可复现基准评测
+
+- **ViDoSeek 15-PDF 诊断子集**：固定 15 份 PDF / 270 页 / 67 题；`vector_only`（本地 BGE-M3）与 `graph_mix`（LightRAG mix）配对对照；参数冻结、页级 Recall/MRR、费用账本、缓存与真实耗时分离、旧实验产物哈希守卫。入口见 `scripts/run_vidoseek15.py`，说明见 [docs/vidoseek15.md](docs/vidoseek15.md)。
+- **更早的 benchmark9 / benchmark24 流水线**：入库校验、开发/测试划分、多方案对照（纯向量 / mix / 重排）、断点续跑与结果核验。见 [docs/benchmark9.md](docs/benchmark9.md)、[docs/benchmark24.md](docs/benchmark24.md)。
+
+### 结构感知切块与证据页审计
+
+- `scripts/benchmark_structure.py`：按物理页切块、表格 rowspan/colspan 展开、表头复制与跨页续表审计；`pages` 与 `header_pages` 分离，避免复制表头虚增证据页命中。
+- 页面视觉转录参与文本索引；回答阶段将检索到的 top-K 唯一页面原图与文字一并交给视觉模型。
+
+### 本地入库与问答工具链
+
+- `scripts/ingest_files.py`：DeepSeek + 本地 BGE-M3 + MinerU 的一键入库（见 [docs/ingest_files.md](docs/ingest_files.md)）。
+- `scripts/evaluate_rag.py`：基于已有知识库的小规模问答抽检，支持 `--vlm` 与多检索模式对比（见 [docs/rag_evaluation.md](docs/rag_evaluation.md)）。
+
+### 运行时基建与测试
+
+- `scripts/benchmark_runtime.py`：API 用量/预算熔断、持久化缓存、本地 embedding 与 LightRAG 适配、GPU 预检。
+- 评测相关单测：`tests/test_vidoseek_metrics.py`、`tests/test_benchmark_metrics.py`、`tests/test_benchmark_structure.py`。
+
+> 说明：大体量产物（模型权重、解析缓存、`output/`、数据集 PDF 等）默认不入库；子集元数据保留在 `datasets/ViDoSeek/subset15/`。本仓库成绩为固定诊断子集上的观察结果，不能直接当作官方全量 ViDoSeek 榜单。
+
+---
+
 ## 🌟 系统概述
 
 *下一代多模态智能*

@@ -84,6 +84,34 @@
 
 ---
 
+## 🧩 Additional Contributions in This Fork
+
+This repository is based on upstream [HKUDS/RAG-Anything](https://github.com/HKUDS/RAG-Anything). On top of the upstream framework, this fork adds **reproducible evaluation, local ops tooling, and auditability**, without rewriting the core multimodal RAG algorithm story.
+
+### Reproducible benchmarks
+
+- **ViDoSeek 15-PDF diagnostic subset**: fixed 15 PDFs / 270 pages / 67 questions; paired comparison of `vector_only` (local BGE-M3) vs `graph_mix` (LightRAG mix); frozen configs, page-level Recall/MRR, cost ledger, cache vs real latency separation, and hash guards against older experiment artifacts. Entry: `scripts/run_vidoseek15.py`. Docs: [docs/vidoseek15.md](docs/vidoseek15.md).
+- **Earlier benchmark9 / benchmark24 pipelines**: ingest verification, train/dev-style splits, multi-arm comparison (vector / mix / rerank), resumable runs, and result verification. Docs: [docs/benchmark9.md](docs/benchmark9.md), [docs/benchmark24.md](docs/benchmark24.md).
+
+### Structure-aware chunking and evidence-page audit
+
+- `scripts/benchmark_structure.py`: physical-page chunking, table rowspan/colspan expansion, header replication and cross-page continuation audit; separate `pages` vs `header_pages` so copied headers do not inflate evidence-page hits.
+- Page-level visual transcripts enter the text index; answer stage feeds top-K unique page images plus text to the vision model.
+
+### Local ingest and QA tooling
+
+- `scripts/ingest_files.py`: one-command ingest with DeepSeek + local BGE-M3 + MinerU ([docs/ingest_files.md](docs/ingest_files.md)).
+- `scripts/evaluate_rag.py`: small-scale QA smoke tests on an existing knowledge base, with `--vlm` and multi-mode comparison ([docs/rag_evaluation.md](docs/rag_evaluation.md)).
+
+### Runtime infrastructure and tests
+
+- `scripts/benchmark_runtime.py`: API usage / budget circuit-breaker, persistent cache, local embedding + LightRAG adapter, GPU preflight.
+- Evaluation unit tests: `tests/test_vidoseek_metrics.py`, `tests/test_benchmark_metrics.py`, `tests/test_benchmark_structure.py`.
+
+> Note: bulky artifacts (model weights, parse caches, `output/`, dataset PDFs) are intentionally excluded from git. Subset metadata lives under `datasets/ViDoSeek/subset15/`. Reported scores are observations on a fixed diagnostic subset, not an official full ViDoSeek leaderboard result.
+
+---
+
 ## 🌟 System Overview
 
 *Next-Generation Multimodal Intelligence*
